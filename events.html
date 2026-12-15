@@ -4,263 +4,207 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Events – marie</title>
-  <meta name="description" content="Yoga-Brunches, Journaling-Nachmittage, Midsommar und mehr. Alle Events und Termine von marie.">
+  <meta name="description" content="Events mit Yoga, Kreativem und gemeinsamer Zeit in kleiner Runde in München. Alle Termine von marie.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hanken+Grotesk:ital,wght@0,300..600;1,400&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=10">
-  <script src="image-slot.js"></script>
-</head>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,300..600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=86">
+  </head>
 <body>
 
-  <nav class="nav nav-dark-hero">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-logo">
-        <img src="assets/logo-marie-transparent.png" alt="marie yoga münchen" width="42" height="42">
-      </a>
-      <div class="nav-links">
-        <a href="ueber-mich.html">Über mich</a>
-        <div class="nav-item has-dropdown">
-          <a href="angebote.html" class="has-caret">Angebote</a>
-          <div class="nav-dropdown nav-dropdown--years">
-            <div class="nav-sub">
-              <a href="angebote.html#physio" class="nav-sub-trigger">Physiotherapie</a>
-              <div class="nav-subdropdown">
-                <a href="angebote.html#physio">Physiotherapie 1:1</a>
-                <a href="buchen.html#physio">Termin anfragen</a>
-              </div>
-            </div>
-            <div class="nav-sub">
-              <a href="angebote.html#yoga" class="nav-sub-trigger">Yoga</a>
-              <div class="nav-subdropdown">
-                <a href="angebote.html#yoga-outdoor">Outdoor Yoga</a>
-                <a href="angebote.html#yoga-1zu1">1:1 Yoga</a>
-                <a href="angebote.html#yoga-online">Online Yoga</a>
-              </div>
-            </div>
+  <header class="mn mn--bild">
+    <div class="mn-flaeche" aria-hidden="true"></div>
+    <a href="index.html" class="mn-logo"><img src="assets/logo-halten-verlauf.svg" alt="marie yoga münchen, zur Startseite" width="59" height="46"></a>
+    <nav class="mn-nav" id="mn-nav" aria-label="Hauptmenü">
+      <ul class="mn-haupt">
+        <li><a href="ueber-mich.html">Über mich</a></li>
+        <li class="mn-mit">
+          <a href="angebote.html">Angebote</a>
+          <button type="button" class="mn-auf" aria-expanded="false" aria-label="Unterpunkte von Angebote"></button>
+          <div class="mn-sub">
+            <div class="mn-text"><p>Von der Einzelbehandlung bis zum Retreat: Alle Angebote bauen auf Körperwissen auf.</p><a href="angebote.html">Alle Angebote ansehen</a></div>
+            <div class="mn-foto" aria-hidden="true"><img data-src="uploads/menue/physio.jpg" alt="" class="is-an"><img data-src="uploads/menue/outdoor.jpg" alt=""><img data-src="uploads/menue/einzel.jpg" alt=""><img data-src="uploads/menue/online.jpg" alt=""></div>
+            <ul>
+              <li><a href="angebote.html#physio">Physiotherapie</a></li>
+              <li><a href="angebote.html#yoga-outdoor">Outdoor Yoga <small>An der Isar und im Englischen Garten</small></a></li>
+              <li><a href="angebote.html#yoga-1zu1">1:1 Yoga</a></li>
+              <li><a href="angebote.html#yoga-online">Online Yoga</a></li>
+            </ul>
           </div>
-        </div>
-        <div class="nav-item has-dropdown">
-          <a href="retreats.html" class="has-caret">Retreats</a>
-          <div class="nav-dropdown nav-dropdown--years">
-            <div class="nav-sub">
-              <a href="retreats.html#2026" class="nav-sub-trigger">2026</a>
-              <div class="nav-subdropdown">
-                <a href="retreats.html#juli">Juli: InBalance</a>
-                <a href="retreats.html#august">August: Physio &amp; Yoga</a>
-                <a href="retreats.html#september">September: Somatic</a>
-              </div>
-            </div>
-            <div class="nav-sub">
-              <a href="retreats.html#2027" class="nav-sub-trigger">2027</a>
-              <div class="nav-subdropdown">
-                <a href="retreats.html#somatics-2027">Somatics Weekend</a>
-                <a href="retreats.html#bergkraft-2027">Juni: Bergkraft</a>
-                <a href="retreats.html#wander-2027">Juli/August: Wander &amp; Wonder</a>
-              </div>
-            </div>
+        </li>
+        <li class="mn-mit">
+          <a href="retreats.html">Retreats</a>
+          <button type="button" class="mn-auf" aria-expanded="false" aria-label="Unterpunkte von Retreats"></button>
+          <div class="mn-sub">
+            <div class="mn-text"><p>Yoga und Natur in kleiner Gruppe, an ausgesuchten Orten und mit viel freier Zeit.</p><a href="retreats.html">Alle Retreats ansehen</a></div>
+            <div class="mn-foto" aria-hidden="true"><img data-src="uploads/menue/karls.jpg" alt="" class="is-an"><img data-src="uploads/menue/wander.jpg" alt=""><img data-src="uploads/menue/rueckblick.jpg" alt=""></div>
+            <ul>
+              <li><a href="retreat-bergkraft.html">Bergkraft im Karls <small>4.–6. Juni 2027</small></a></li>
+              <li><a href="retreat-wander-wonder.html">Wander &amp; Wonder <small>Juli oder August 2027</small></a></li>
+              <li><a href="retreats.html#2026">Retreats 2026 <small>Rückblick</small></a></li>
+            </ul>
           </div>
-        </div>
-        <div class="nav-item has-dropdown">
-          <a href="events.html" class="has-caret">Events</a>
-          <div class="nav-dropdown">
-            <a href="events.html">Alle Events</a>
-            <a href="events.html#von-innen-warm">Von innen warm, 13.11.2026</a>
-            <a href="events.html#adventskalender">Adventskalender 2026</a>
-            <a href="events.html#brunch">Yoga &amp; Brunch, Termin folgt</a>
-            <a href="events.html#midsommar">Midsommar, 25.6.2027</a>
-            <a href="events.html#private-events">Private Events</a>
+        </li>
+        <li class="mn-mit">
+          <a href="events.html">Events</a>
+          <button type="button" class="mn-auf" aria-expanded="false" aria-label="Unterpunkte von Events"></button>
+          <div class="mn-sub">
+            <div class="mn-text"><p>Yoga, Kreatives und gemeinsame Zeit, immer in kleiner Runde.</p><a href="events.html">Alle Events ansehen</a></div>
+            <div class="mn-foto" aria-hidden="true"><img data-src="uploads/menue/midsommar.jpg" alt="" class="is-an"><img data-src="uploads/menue/brunch.jpg" alt=""><img data-src="uploads/menue/privat.jpg" alt=""><img data-src="uploads/menue/vergangen.jpg" alt=""></div>
+            <ul>
+              <li><a href="events.html#midsommar">Midsommar <small>25. Juni 2027</small></a></li>
+              <li><a href="events.html#brunch">Yoga &amp; Brunch <small>Termin folgt</small></a></li>
+              <li><a href="events.html#private-events">Private Events <small>Auf Anfrage</small></a></li>
+              <li><a href="events.html#vergangene-events">Vergangene Events</a></li>
+            </ul>
           </div>
-        </div>
+        </li>
+      </ul>
+      <div class="mn-kontakt">
+        <a href="buchen.html" class="hero-pill">Termin buchen</a>
+        <a href="mailto:info@marieyogaaa.de">info@marieyogaaa.de</a>
+        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener">Instagram</a>
       </div>
-      <a href="buchen.html" class="btn btn-primary nav-cta">Buchen</a>
-      <button class="nav-burger" aria-label="Menü öffnen" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+    </nav>
+    <a href="buchen.html" class="btn btn-primary mn-cta">Buchen</a>
+    <button type="button" class="mn-burger" aria-controls="mn-nav" aria-expanded="false" aria-label="Menü öffnen"><span></span><span></span></button>
+  </header>
+  <div class="mn-schleier" aria-hidden="true"></div>
 
-  <section class="hero" style="background-image: url('uploads/events-hero.webp')">
-    <div class="hero-text">
-      <h1>Events &amp; Termine</h1>
-      <p class="sub" style="margin-top:14px;">Yoga-Brunches, Journaling-Nachmittage und besondere Abende. Die Events finden in kleiner Runde statt, meistens draußen.</p>
-    </div>
-  </section>
-
-  <section class="events-content" style="padding-bottom:0;">
-    <div class="container">
-
-      <!-- Featured: VON INNEN WARM (nächstes Event) -->
-      <div class="event-featured event-featured--img" id="von-innen-warm">
-        <img class="event-featured-img" src="uploads/von-innen-warm-flyer.webp" alt="Flyer: VON INNEN WARM, ein Abend zum Einkuscheln, Fühlen und Verbinden">
-        <div>
-          <h3>VON INNEN WARM</h3>
-          <p>Ein Abend zum Einkuscheln, Fühlen und Verbinden, für Frauen von Frauen. Gemeinsam mit Veronika Embloom im Kali &amp; Friends: Cacaozeremonie, Somatic Yin Yoga, Journaling und Sharing Circle.</p>
-        </div>
-        <div class="ev-feat-cta">
-          <span class="ev-feat-price">Fr, 13. Nov 2026<br>18:30–21:00 Uhr, 55 €</span>
-          <a href="buchen.html#von-innen-warm" class="btn btn-primary">Jetzt anmelden</a>
-        </div>
-      </div>
-
-      <!-- Featured: Adventskalender -->
-      <div class="event-featured event-featured--img" id="adventskalender">
-        <img class="event-featured-img" src="uploads/adventszeit-2026-flyer-v2.webp" alt="Adventszeit 2026: Dein achtsamer Moment mit Dir">
-        <div>
-          <h3>Adventskalender</h3>
-          <p>24 Tage mit kurzen Impulsen zu Yoga, Physio und Achtsamkeit, direkt über Telegram und WhatsApp. Dein Begleiter durch die Adventszeit, vom 1. bis 24. Dezember. Jetzt erhältlich.</p>
-        </div>
-        <div class="ev-feat-cta">
-          <span class="ev-feat-price">Vorweihnachtszeit 2026, 24 €</span>
-          <a href="buchen.html#adventskalender" class="btn btn-primary">Jetzt anmelden</a>
-        </div>
-      </div>
-
-      <!-- Midsommar Foto -->
+  <section class="hero-split">
+    <div class="hs-media hs-media--bild"><img src="uploads/events-midsommar.webp" alt="Gedeckte Tafel mit bunten Blumen im Park, darüber hängen Lampions" style="object-position:40% 50%"></div>
+    <div class="hs-media hs-media--video"><img src="uploads/events-hero.webp" alt="Yoga in kleiner Runde auf einer Wiese im Park" style="object-position:50% 50%"></div>
+    <h1><span>Events</span> <span>&amp; Termine</span></h1>
+    <div class="hs-unten">
+      <div class="hs-spalte"><div class="hs-inhalt hs-ctas">
+        <a href="#kommend" class="hero-pill">Kommende Events</a>
+        <a href="#private-events" class="hero-link">Private Events</a>
+      </div></div>
+      <div class="hs-spalte hs-spalte--rechts"><div class="hs-inhalt">
+        <p class="hs-text">Yoga, Kreatives und gemeinsame Zeit, immer in kleiner Runde und meistens draußen.</p>
+      </div></div>
     </div>
   </section>
 
-
-  <section class="events-content" style="padding-top:72px;padding-bottom:0;">
-    <div class="container">
-
-      <!-- Yoga & Brunch / Yoga & Create -->
-      <div class="event-featured" id="brunch">
-        <div>
-          <h3>Yoga &amp; Brunch oder Yoga &amp; Create</h3>
-          <p>Noch offen, welches Format es wird: Yoga am Morgen mit gemeinsamem Brunch, oder eine kreative Yoga-Stunde. Special, lass dich überraschen.</p>
-        </div>
-        <div class="ev-feat-cta">
-          <span class="ev-feat-price">Termin und Ort folgen</span>
-          <a href="buchen.html#brunch" class="btn btn-outline">Interesse melden</a>
-        </div>
-      </div>
-
-      <!-- Midsommar -->
-      <div class="event-featured" id="midsommar">
-        <div>
-          <h3>Midsommar</h3>
-          <p>Ein Yoga-Abend zur Sommersonnenwende, draußen im Englischen Garten. Wir beginnen mit einer ruhigen Yoga-Praxis und binden danach Blumenkränze. Wir lassen uns dabei viel Zeit. Eine schöne Art, in den Sommer zu starten.</p>
-        </div>
-        <div class="ev-feat-cta">
-          <span class="ev-feat-price">Fr, 25. Juni 2027, 57 €</span>
-          <a href="buchen.html#midsommar" class="btn btn-primary">Jetzt anmelden</a>
-        </div>
-      </div>
-
+  <section class="an-ueber" id="kommend" aria-labelledby="kommend-titel">
+    <h2 id="kommend-titel">Kommende Events</h2>
+    <div class="st-zeilen">
+      <a href="buchen.html#midsommar" id="midsommar"><span class="st-wann">Fr, 25. Juni 2027</span><strong>Midsommar</strong><span class="st-was">Ein Yoga-Abend zur Sommersonnenwende im Englischen Garten. Nach einer ruhigen Praxis binden wir Blumenkränze und lassen uns dabei viel Zeit.</span><span class="st-preis">57 €</span><span class="st-tun">Jetzt anmelden</span></a>
+      <a href="buchen.html#brunch" id="brunch"><span class="st-wann">Termin und Ort folgen</span><strong>Yoga &amp; Brunch oder Yoga &amp; Create</strong><span class="st-was">Entweder Yoga am Morgen mit gemeinsamem Brunch oder eine kreative Yoga-Stunde. Welches Format es wird, entscheidet sich noch.</span><span class="st-preis">folgt</span><span class="st-tun">Interesse melden</span></a>
     </div>
   </section>
 
-  <section class="events-midsommar-photo">
-    <img src="uploads/events-midsommar-tafel.webp" alt="Lange Tafel mit Blumen und weißer Tischdecke unter Bäumen" width="1714" height="892" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+  <section class="st-teil an-teil" id="private-events">
+    <div class="st-flaeche st-flaeche--salbei">
+      <h2>Yoga für deinen besonderen Moment</h2>
+      <div>
+        <p class="rt-lead">Ein JGA, ein runder Geburtstag oder ein Abend mit deinen liebsten Menschen.</p>
+        <div class="an-fliess"><p>Ich stimme die Yoga-Einheit auf eure Gruppe und den Anlass ab. Ich komme zu euch, oder wir suchen zusammen einen schönen Ort in München und Umgebung: an der Isar, in einer Halle oder auf einer Dachterrasse.</p></div>
+        <div class="rt-knoepfe"><a href="mailto:info@marieyogaaa.de" class="btn btn-primary">Anfrage stellen</a></div>
+      </div>
+    </div>
+    <div class="st-foto"><img src="uploads/events-private.jpg" alt="Yoga mit einer kleinen Gruppe in einem Garten" loading="lazy" style="object-position:50% 30%"></div>
   </section>
 
-  <section id="private-events" style="background:var(--green);padding:var(--pad-y) 0;color:var(--cream);">
-    <div class="container">
-      <div class="events-private-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:stretch;">
-        <div style="display:flex;flex-direction:column;gap:24px;">
-          <h2 style="color:var(--cream);">Yoga für deinen besonderen Moment</h2>
-          <p style="color:rgba(255,253,247,0.8);">Ein JGA, ein runder Geburtstag, ein Abend mit deinen liebsten Menschen. Ich komme zu euch oder wir suchen einen schönen Ort in München und Umgebung.</p>
-          <p style="color:rgba(255,253,247,0.8);">Was ich anbiete: eine Yoga-Einheit, die ich auf eure Gruppe und den Anlass abstimme. Ob draußen an der Isar, in einer Halle oder auf einer Dachterrasse: Ich freue mich über eure Anfrage.</p>
-          <p style="color:rgba(255,253,247,0.8);font-size:15px;">Bilder des Events folgen.</p>
-          <a href="mailto:info@marieyogaaa.de" class="btn btn-solid-white" style="align-self:flex-start;">Anfrage stellen</a>
-        </div>
-        <div class="events-private-img" style="height:calc(100% + 2 * var(--pad-y));margin-top:calc(-1 * var(--pad-y));margin-bottom:calc(-1 * var(--pad-y));margin-right:calc(-1 * max(var(--pad-x), (100vw - var(--max-w)) / 2 + var(--pad-x)));border-radius:0;overflow:hidden;">
-          <img src="uploads/events-private.jpg" alt="Yoga Gartenparty – private Events" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;">
-        </div>
-      </div>
+  <section class="an-bald" id="team-events">
+    <h2>In Vorbereitung</h2>
+    <div class="an-bald-rechts">
+      <h3>Team Events</h3>
+      <p>Du willst mit deinem Team raus? Ich plane gerade ein Format für Firmen und kleine Gruppen. Melde dich, wenn du Interesse hast.</p>
+      <a href="mailto:info@marieyogaaa.de" class="text-link">Interesse melden</a>
     </div>
   </section>
 
-  <section class="events-content" style="padding-top:60px;">
-    <div class="container">
-      <!-- Team Events Coming Soon -->
-      <div class="team-events">
-        <div class="team-events-img" role="img" aria-label="Weiche Farbfläche in Blau und Grün"></div>
-        <div class="team-events-body">
-          <span class="cs-badge" style="margin-bottom:12px;">Coming soon</span>
-          <h3 style="font-size:26px;margin-bottom:10px;">Team Events</h3>
-          <p style="color:var(--text-muted);max-width:520px;">Du willst mit deinem Team raus? Ich plane gerade ein Format für Firmen und kleine Gruppen. Meld dich, wenn du Interesse hast.</p>
-        </div>
-        <div style="padding-top:4px;">
-          <a href="mailto:info@marieyogaaa.de" class="btn btn-outline">Interesse bekunden</a>
-        </div>
+  <section class="an-rueck" id="vergangene-events" aria-labelledby="rueck-titel">
+    <h2 id="rueck-titel">Vergangene Events</h2>
+    <div class="rueckblick-liste">
+        <article class="rueckblick" id="adventskalender">
+          <img src="uploads/adventszeit-2026-flyer-v2.webp" alt="Flyer: Adventszeit 2026, dein achtsamer Moment mit dir" loading="lazy">
+          <div>
+            <p class="event-card-date">1. bis 24. Dezember 2026</p>
+            <h3>Adventskalender</h3>
+            <p>24 Tage mit kurzen Impulsen zu Yoga, Physio und Achtsamkeit, direkt über Telegram und WhatsApp.</p>
+          </div>
+        </article>
+        <article class="rueckblick" id="von-innen-warm">
+          <img src="uploads/von-innen-warm-flyer.webp" alt="Flyer: VON INNEN WARM, ein Abend zum Einkuscheln, Fühlen und Verbinden" loading="lazy">
+          <div>
+            <p class="event-card-date">13. November 2026</p>
+            <h3>VON INNEN WARM</h3>
+            <p>Ein Abend für Frauen von Frauen, gemeinsam mit Veronika Embloom im Kali &amp; Friends: Cacaozeremonie, Somatic Yin Yoga, Journaling und Sharing Circle.</p>
+          </div>
+        </article>
       </div>
-
-    </div>
   </section>
 
   <!-- Instagram Feed -->
-  <section class="ig-feed-section">
-    <div class="container">
-      <div class="ig-feed-header">
-        <div>
-          <h2>Aktuelle Termine, Einblicke und Momente aus meinem Yoga-Alltag.</h2>
-          <p style="color:var(--text-muted);margin-top:8px;">Neue Events und Termine kündige ich zuerst auf Instagram an.</p>
+  <section class="insta">
+    <div class="insta-kopf">
+      <h2>Auf Instagram</h2>
+      <div class="insta-text">
+        <p>Aktuelle Termine, Einblicke und Momente aus meinem Yoga-Alltag.</p>
+        <div class="insta-zeile">
+          <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="text-link">@marieyogaaa folgen</a>
+          <span class="insta-pfeile"><button type="button" class="stimmen-arrow" aria-label="Vorherige Beiträge"></button><button type="button" class="stimmen-arrow" aria-label="Nächste Beiträge"></button></span>
         </div>
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="btn btn-primary">Auf Instagram folgen</a>
-      </div>
-      <div class="ig-feed-grid">
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="ig-tile" style="background:rgba(193,174,226,0.35);"></a>
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="ig-tile" style="background:rgba(186,200,189,0.45);"></a>
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="ig-tile" style="background:rgba(52,79,56,0.12);"></a>
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="ig-tile" style="background:rgba(193,174,226,0.55);"></a>
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="ig-tile" style="background:rgba(186,200,189,0.25);"></a>
-        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="ig-tile" style="background:rgba(52,79,56,0.08);"></a>
       </div>
     </div>
+    <div class="insta-band" tabindex="-1">
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/karls/yoga-blumen.jpg" alt="Marie sitzt lachend in einer Blumenwiese, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/karls/wandern-see.jpg" alt="Klarer Bergsee bei Mittenwald, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/menue/einzel.jpg" alt="Marie in einer Drehung unter einem Olivenbaum, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/karls/bar-blumen.jpg" alt="Blumenstrauß auf einem Holztresen, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/menue/outdoor.jpg" alt="Marie sitzt auf der Matte an der Isar, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/karls/wandern-alpengluehen.jpg" alt="Berggipfel im Abendlicht, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/menue/online.jpg" alt="Marie mit gefalteten Händen, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/karls/yoga-wiese.jpg" alt="Marie meditiert auf einer Bergwiese, zum Instagram-Profil" loading="lazy"></a>
+      <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="insta-bild"><img src="uploads/menue/rueckblick.jpg" alt="Weg in den Bergen bei Sonnenuntergang, zum Instagram-Profil" loading="lazy"></a>
+    </div>
   </section>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="footer-logo"><img src="assets/logo-marie-transparent.png" alt="marie yoga münchen"></a>
-          <ul class="footer-contact">
-            <li><a href="mailto:info@marieyogaaa.de"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@marieyogaaa.de</a></li>
-            <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>München</span></li>
-          </ul>
-          <div class="footer-social">
-            <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
-          </div>
-          <a href="buchen.html" class="btn btn-primary footer-cta">Termin buchen</a>
+  <footer class="fuss">
+    <div class="fuss-innen">
+      <div class="fuss-spalten">
+        <div class="fuss-spalte">
+          <h2>Kontakt</h2>
+          <a href="mailto:info@marieyogaaa.de">info@marieyogaaa.de</a>
+          <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="fuss-insta" aria-label="Marie auf Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
         </div>
-
-        <nav class="footer-col" aria-label="Seiten">
+        <nav class="fuss-spalte" aria-label="Seiten">
+          <h2>Seiten</h2>
           <a href="index.html">Home</a>
           <a href="ueber-mich.html">Über mich</a>
           <a href="angebote.html">Angebote</a>
           <a href="buchen.html">Buchen</a>
         </nav>
-        <nav class="footer-col" aria-label="Angebote">
+        <nav class="fuss-spalte" aria-label="Angebote">
+          <h2>Angebote</h2>
           <a href="angebote.html#physio">Physiotherapie</a>
-          <a href="angebote.html#yoga-outdoor">Outdoor Yoga</a>
-          <a href="angebote.html#yoga-1zu1">1:1 Yoga</a>
-          <a href="angebote.html#yoga-online">Online Yoga</a>
+          <a href="angebote.html#yoga">Yoga</a>
+          <a href="events.html">Events</a>
+          <a href="retreats.html">Retreats</a>
         </nav>
-        <nav class="footer-col" aria-label="Retreats und Events">
-          <a href="retreats.html#2027">Retreats 2027</a>
-          <a href="retreats.html#2026">Retreats 2026</a>
-          <a href="events.html">Alle Events</a>
-          <a href="events.html#midsommar">Midsommar</a>
-        </nav>
-        <nav class="footer-col" aria-label="Rechtliches">
+        <nav class="fuss-spalte" aria-label="Rechtliches">
+          <h2>Rechtliches</h2>
           <a href="impressum.html">Impressum</a>
           <a href="datenschutz.html">Datenschutz</a>
           <a href="agb.html">AGB</a>
-          <button type="button" class="cookie-settings-link">Cookie-Einstellungen</button>
+          <button type="button" class="cookie-settings-link">Cookies</button>
         </nav>
       </div>
-      <div class="footer-bottom">
-        <span>© 2026 Marieyoga – Yoga &amp; Physiotherapie in München</span>
-        <a href="#" class="footer-top">Nach oben ↑</a>
+      <div class="fuss-ende">
+        <p>© 2026 Marieyoga<br><a href="https://www.wavepurpose.com" target="_blank" rel="noopener">Website by wavepurpose</a></p>
+        <div class="fuss-marke"><img src="assets/logo-halten-verlauf.svg" alt=""></div>
+        <a href="#" class="footer-top">Nach oben <i class="pfeil pfeil--hoch" aria-hidden="true"></i></a>
       </div>
     </div>
   </footer>
 
-  <script src="js/nav.js"></script>
+  <script src="js/menue.js?v=3"></script>
+  <script src="js/footer.js?v=4"></script>
+  <script src="js/hero-split.js?v=5"></script>
+  <script src="js/retreat.js?v=3"></script>
   <script src="js/reveal.js?v=3"></script>
   <script src="js/cookie-banner.js"></script>
-  <script src="js/instagram-feed.js"></script>
+  <script src="js/instagram-feed.js?v=5"></script>
 </body>
 </html>
