@@ -3792,3 +3792,24 @@ p, li { font-weight: 400; }
   .mids .insta-bild { flex-basis: 62vw; }
   .mids-pfeile { display: none; }
 }
+
+/* Über mich: zwei Porträts nebeneinander */
+.um-duo { display: grid; grid-template-columns: 1fr 1fr; background: var(--sage); }
+.um-duo img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; object-position: 50% 75%; }
+.um-duo img + img { object-position: 50% 30%; }
+.um-kopf .st-foto > img { object-position: 50% 45%; }
+.um-draussen .st-voll-bild { object-position: 20% 70%; }
+@media (max-width: 760px) {
+  .um-duo img { aspect-ratio: 3 / 4; }
+  .um-draussen .st-voll-bild { object-position: 33% 50%; }
+}
+
+/* Angebote: Foto unter der Physiotherapie-Überschrift */
+.an-text:has(.an-text-bild) { grid-template-rows: auto 1fr; row-gap: clamp(36px, 4vw, 64px); }
+.an-text-bild { grid-column: 1; align-self: start; display: block; width: calc(100% - 2 * var(--st-x)); height: auto; aspect-ratio: 4 / 5; margin: 0 var(--st-x); object-fit: cover; object-position: 50% 40%; }
+.an-text:has(.an-text-bild) .an-text-rechts { grid-column: 2; grid-row: 1 / span 2; }
+@media (max-width: 900px) {
+  .an-text:has(.an-text-bild) .an-text-rechts { grid-column: 1; grid-row: auto; }
+}
+.hs-media .an-kopf-yoga { object-position: 45% 30%; }
+@media (max-width: 760px) { .hs-media .an-kopf-yoga { object-position: 50% 74%; } }
