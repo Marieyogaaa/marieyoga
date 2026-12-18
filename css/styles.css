@@ -3761,3 +3761,13 @@ p, li { font-weight: 400; }
 .st-teil--leise .st-kopf h2 { margin: 0; max-width: 6em; position: sticky; top: calc(var(--nav-h) + 40px); }
 .st-teil--leise .st-flaeche { padding-top: 0; padding-bottom: 0; justify-content: flex-start; }
 @media (max-width: 900px) { .st-teil--leise { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+
+/* 18.12.2026: Notizen Angebote und Retreats */
+/* Mehr Rand links und rechts auf der ganzen Seite (Desktop) */
+:root { --st-x: clamp(24px, 4.2vw, 72px); }
+@media (max-width: 900px) { :root { --st-x: var(--pad-x); } }
+/* Text-Link neben Button auf gleicher Höhe */
+.rt-knoepfe .text-link { align-self: center; }
+/* Ölbegleitung: ruhiger Streifen auf Weiß statt Verlauf wie bei Liebe Worte */
+.an-bald { background: var(--bg-lace); border-top: 1px solid rgba(52,79,56,0.16); }
+.an-karte-bild img { display: block; width: 100%; height: 100%; object-fit: cover; }
