@@ -31,7 +31,13 @@ function bewegeBand(band) {
   var TEMPO = 0.028;              // Pixel pro Millisekunde, etwa 28 px pro Sekunde
   var pos = 0, tempo = 0, wunsch = 0, sprung = null, laeuft = false, vorher = 0;
 
-  function ende() { return Math.max(0, band.scrollWidth - band.clientWidth); }
+  // Aus der Lage der Bilder gerechnet: scrollWidth schrumpft mit, sobald die
+  // Schiene verschoben ist, das letzte Bild käme dann nie ganz ins Bild.
+  function ende() {
+    var rand = getComputedStyle(band), erstes = band.firstElementChild, letztes = band.lastElementChild;
+    var inhalt = letztes.offsetLeft + letztes.offsetWidth - erstes.offsetLeft;
+    return Math.max(0, inhalt + parseFloat(rand.paddingLeft) + parseFloat(rand.paddingRight) - band.clientWidth);
+  }
   function setze() {
     pos = Math.max(0, Math.min(ende(), pos));
     band.style.setProperty('--schub', (-pos).toFixed(2) + 'px');
