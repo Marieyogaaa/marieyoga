@@ -2572,6 +2572,7 @@ body { font-size: 17px; }
   transition-delay: 150ms, 150ms, 0s;
 }
 .testimonials-grid.is-stimmen .testi-quote {
+  /* Größe unten überschrieben (18.12.: kleiner) */
   font-family: var(--f-h);
   font-size: clamp(22px, 2.5vw, 34px);
   line-height: 1.4;
@@ -3112,7 +3113,7 @@ p, li { font-weight: 400; }
    Stil des Einstiegs für die restliche Startseite (11.12.):
    randlose Hälften, große Überschriften, ruhige Flächen
    ============================================================ */
-:root { --st-x: clamp(20px, 1.8vw, 32px); --st-h2: clamp(40px, 5.6vw, 104px); }
+:root { --st-x: clamp(20px, 1.8vw, 32px); --st-h2: clamp(38px, 4.4vw, 80px); }
 .st-teil { display: grid; grid-template-columns: 1fr 1fr; min-height: max(calc(100svh - var(--nav-h)), 600px); }
 .st-foto { position: relative; min-height: 420px; overflow: hidden; background: var(--sage); }
 .st-foto > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -3736,3 +3737,27 @@ p, li { font-weight: 400; }
   .an-karten { gap: 64px; }
   .an-preise div { grid-template-columns: 8.5em 1fr; }
 }
+
+/* 18.12.2026: Notizen Startseite */
+.testimonials-grid.is-stimmen .testi-quote { font-size: clamp(20px, 1.85vw, 27px); }
+@media (min-width: 901px) {
+  /* Pfeile bei Liebe Worte rechts unter der Stimme */
+  .testimonials-verlauf .container { grid-template-areas: "kopf stimme" ". steuer"; }
+  .testimonials-verlauf .stimmen-controls { justify-self: end; align-self: start; margin-top: 40px; margin-right: var(--st-x); }
+}
+/* Angebotskacheln: kein Farbschleier und kein Text im Bild, nur der Zoom */
+.offer-tile-img::after, .offer-tile-hover { display: none; }
+/* Footer-Logo kleiner */
+.fuss-marke img { height: clamp(110px, 12vw, 200px); }
+@media (max-width: 900px) { .fuss-marke img { height: 30vw; } }
+/* Instagram: Satz als Link */
+.insta-folgen { display: block; max-width: 24em; font-size: clamp(18px, 1.45vw, 23px); line-height: 1.45; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+@media (hover: hover) and (pointer: fine) { .insta-folgen:hover { text-decoration-color: transparent; } }
+/* Retreat-Bild auf der Startseite: wärmer und ruhiger, passend zum Foto bei Über mich (Vorschlag 18.12.) */
+.st-voll--zug .st-voll-bild { filter: saturate(0.7) sepia(0.16) brightness(0.98) contrast(0.95); }
+/* Events ohne Foto: Überschrift links auf Weiß, Termine rechts */
+.st-teil--leise { min-height: 0; background: var(--bg-lace); padding: clamp(72px, 8vw, 128px) 0; border-top: 1px solid rgba(52,79,56,0.16); }
+.st-teil--leise .st-kopf { padding: 0 var(--st-x); color: var(--green); }
+.st-teil--leise .st-kopf h2 { margin: 0; max-width: 6em; position: sticky; top: calc(var(--nav-h) + 40px); }
+.st-teil--leise .st-flaeche { padding-top: 0; padding-bottom: 0; justify-content: flex-start; }
+@media (max-width: 900px) { .st-teil--leise { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
