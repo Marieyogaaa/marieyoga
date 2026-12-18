@@ -1,35 +1,14 @@
-// Instagram-Band: eigene Fotos als Start, nach Zustimmung die echten Beiträge
-// über Behold (feeds.behold.so). Beim Darüberfahren gleitet das Band langsam
+// Instagram-Band: eigene Fotos als Start, dann die echten Beiträge. Sie kommen
+// über die eigene Website (api/instagram.js), der Browser verbindet sich nicht mit
+// Behold oder Instagram. Beim Darüberfahren gleitet das Band langsam
 // weiter und kehrt am Ende um. Pfeile und Wischen gehen immer.
 
-var IG_FEED_URL = 'https://feeds.behold.so/Obnzxd1GsCsK3oDGQv4c';
-var IG_POST_COUNT = 12;
+var IG_FEED_URL = '/api/instagram';
 
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.insta-band').forEach(bewegeBand);
   var band = document.querySelector('.insta:not(.rt-band) .insta-band');
-  if (!band) return;
-
-  if (localStorage.getItem('cookie-consent') === 'all') {
-    ladeBeitraege(band);
-    return;
-  }
-
-  var hinweis = document.createElement('div');
-  hinweis.className = 'insta-hinweis';
-  hinweis.innerHTML =
-    '<button type="button" class="btn btn-outline">Neueste Beiträge laden</button>' +
-    '<p>Dabei werden Bilder von Instagram über den Dienst Behold abgerufen. ' +
-    'Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>';
-  band.parentNode.insertBefore(hinweis, band.nextSibling);
-
-  function los() {
-    if (!hinweis.isConnected) return;
-    hinweis.remove();
-    ladeBeitraege(band);
-  }
-  hinweis.querySelector('button').addEventListener('click', los);
-  document.addEventListener('cookie-consent-all', los);
+  if (band) ladeBeitraege(band);
 });
 
 function bewegeBand(band) {
@@ -113,28 +92,26 @@ function ladeBeitraege(band) {
   if (band.dataset.loaded) return;
   band.dataset.loaded = 'true';
 
-  fetch(IG_FEED_URL, { cache: 'no-store' })
+  fetch(IG_FEED_URL)
     .then(function (res) {
       if (!res.ok) throw new Error('Feed nicht erreichbar');
       return res.json();
     })
     .then(function (data) {
-      var posts = (data.posts || []).slice(0, IG_POST_COUNT);
+      var posts = data.posts || [];
       if (!posts.length) return;
 
       band.innerHTML = '';
       band.scrollLeft = 0;
       posts.forEach(function (post) {
-        var groesse = post.sizes && (post.sizes.large || post.sizes.medium);
-        var text = (post.prunedCaption || post.caption || '').split('\n')[0];
         var a = document.createElement('a');
         a.className = 'insta-bild';
         a.href = post.permalink;
         a.target = '_blank';
         a.rel = 'noopener';
         var img = document.createElement('img');
-        img.src = groesse ? groesse.mediaUrl : (post.thumbnailUrl || post.mediaUrl);
-        img.alt = text || 'Instagram-Beitrag von @marieyogaaa';
+        img.src = post.bild;
+        img.alt = post.text || 'Instagram-Beitrag von @marieyogaaa';
         img.loading = 'lazy';
         a.appendChild(img);
         band.appendChild(a);
