@@ -3768,3 +3768,27 @@ p, li { font-weight: 400; }
 /* Ölbegleitung: ruhiger Streifen auf Weiß statt Verlauf wie bei Liebe Worte */
 .an-bald { background: var(--bg-lace); border-top: 1px solid rgba(52,79,56,0.16); }
 .an-karte-bild img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* ============================================================
+   Midsommar (Events): Foto über die ganze Breite, links der Text,
+   die Bilderreihe beginnt im Bild und läuft rechts hinaus
+   ============================================================ */
+.mids { position: relative; display: grid; grid-template-columns: minmax(0, 38vw) minmax(0, 1fr); align-items: start; min-height: max(58vw, 640px); padding-top: clamp(72px, 7vw, 124px); overflow: hidden; background: #0d120e; color: var(--cream); scroll-margin-top: var(--nav-h); }
+.mids-grund { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.mids::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, rgba(13,18,14,0.62), rgba(13,18,14,0) 52%); pointer-events: none; }
+.mids-text, .mids-reihe { position: relative; z-index: 1; }
+.mids-text { padding: 0 var(--st-x); }
+.mids-text h2 { max-width: 7.2em; font-size: var(--st-h2); line-height: 1.04; letter-spacing: -0.02em; color: inherit; }
+.mids-text p { max-width: 20em; margin: 22px 0 30px; font-size: clamp(18px, 1.45vw, 23px); line-height: 1.45; }
+.mids-reihe { min-width: 0; }
+.mids .insta-band { padding-left: 0; }
+.mids .insta-bild { flex-basis: clamp(220px, 21vw, 400px); background: #1a211b; }
+.mids-pfeile { display: flex; justify-content: flex-end; gap: 12px; padding: 18px var(--st-x) 0; }
+.mids .stimmen-arrow { border-color: rgba(255,253,247,0.75); color: var(--cream); }
+@media (max-width: 760px) {
+  .mids { display: flex; flex-direction: column; align-items: stretch; gap: 36px; min-height: 0; padding-bottom: 74vw; }
+  .mids-grund { object-position: 46% 100%; }
+  .mids .insta-band { padding-left: var(--st-x); }
+  .mids .insta-bild { flex-basis: 62vw; }
+  .mids-pfeile { display: none; }
+}
