@@ -3813,3 +3813,74 @@ p, li { font-weight: 400; }
 }
 .hs-media .an-kopf-yoga { object-position: 45% 30%; }
 @media (max-width: 760px) { .hs-media .an-kopf-yoga { object-position: 50% 74%; } }
+
+/* ============================================================
+   19.12.2026: Notizen Angebote und Events
+   ============================================================ */
+/* Einstieg mit einem Bild über die ganze Breite */
+.hero-split--ein .hs-media { left: 0; right: 0; width: 100%; }
+.hero-split--ein .hs-media::after { background: linear-gradient(to bottom, rgba(24,32,26,0.6) 0%, rgba(24,32,26,0.4) 34%, rgba(24,32,26,0.04) 56%, rgba(24,32,26,0.12) 70%, rgba(24,32,26,0.6) 100%); }
+.hero-split--ein .hs-unten { align-items: end; }
+.hero-split--ein .hs-inhalt { height: auto; min-height: 0; padding-bottom: 44px; }
+.hs-media .an-kopf-breit { object-position: 50% 40%; }
+.hs-media .ev-kopf-breit { object-position: 50% 60%; }
+@media (max-width: 680px) {
+  .hero-split--ein { grid-template-rows: 1fr auto; min-height: 92svh; }
+  .hero-split--ein .hs-media { top: 0; bottom: 0; height: auto; }
+  .hero-split--ein .hs-inhalt { padding-bottom: 32px; }
+  .hs-media .an-kopf-breit { object-position: 47% 50%; }
+  .hs-media .ev-kopf-breit { object-position: 22% 50%; }
+}
+
+/* Angebote: mehr Weißraum, kleinere Bilder. Alle Fotos haben dieselbe Breite. */
+:root { --an-bild: clamp(280px, 30vw, 520px); }
+.an-text:has(.an-text-bild) { row-gap: clamp(48px, 5vw, 88px); }
+.an-text:has(.an-text-bild) > h2 { grid-column: 1 / -1; max-width: none; }
+.an-text:has(.an-text-bild) > h2 span { display: block; }
+.an-text:has(.an-text-bild) .an-text-rechts { grid-row: 2; }
+.an-text-bild { width: var(--an-bild); }
+.an-draussen { padding-top: clamp(96px, 11vw, 190px); padding-bottom: clamp(96px, 11vw, 190px); }
+.an-draussen .rt-prog-kopf { grid-template-columns: calc(50vw - var(--st-x)) 1fr; align-items: start; margin-bottom: clamp(56px, 6vw, 104px); }
+.an-draussen .rt-prog-kopf p { padding-left: var(--st-x); }
+.an-draussen h2 { font-size: var(--st-h2); line-height: 1.04; letter-spacing: -0.02em; }
+.an-karten { gap: 0; grid-template-columns: calc(50vw - var(--st-x)) 1fr; }
+.an-karte + .an-karte { padding-left: var(--st-x); }
+.an-karte-bild { width: var(--an-bild); max-width: 100%; aspect-ratio: 4 / 5; }
+.an-karte .an-preise { max-width: 34em; padding-right: var(--st-x); }
+.an-luft { min-height: 0; align-items: center; padding: clamp(96px, 11vw, 190px) 0; background: var(--bg-lace); }
+.an-luft + .an-luft { border-top: 1px solid rgba(52,79,56,0.16); }
+.an-luft .st-foto { width: var(--an-bild); min-height: 0; height: auto; aspect-ratio: 4 / 5; margin: 0 var(--st-x); }
+.an-luft .st-flaeche { justify-content: flex-start; gap: clamp(32px, 3.4vw, 56px); padding-top: 0; padding-bottom: 0; }
+@media (max-width: 900px) {
+  :root { --an-bild: min(72vw, 420px); }
+  .an-text:has(.an-text-bild) .an-text-rechts { grid-row: auto; }
+  .an-draussen .rt-prog-kopf, .an-karten { grid-template-columns: minmax(0, 1fr); }
+  .an-draussen .rt-prog-kopf p, .an-karte + .an-karte { padding-left: 0; }
+  .an-karten { gap: 80px; }
+  .an-karte .an-preise { padding-right: 0; }
+  .an-luft { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .an-luft .st-foto { order: -1; }
+}
+
+/* Footer: Links etwas kleiner */
+.fuss-spalte { font-size: clamp(17px, 1.2vw, 21px); }
+.fuss-spalte h2 { font-size: 13px; }
+.fuss-ende { font-size: 14px; }
+
+/* Instagram-Zeichen statt Textlink */
+.insta-icon { display: inline-block; margin-left: -8px; padding: 8px; color: var(--green); }
+.insta-icon svg { display: block; width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.4; }
+.insta-icon:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+/* Cookie-Einstellungen hell, damit sie sich vom grünen Footer abheben */
+#cookie-banner.cb-info { background: var(--cream); color: var(--green); }
+.cb-info #cb-text .cb-title, .cb-info #cb-text a { color: var(--green); }
+.cb-info #cb-text p:not(.cb-title) { font-size: 15px; color: var(--green); }
+.cb-info #cb-accept { background: var(--green); color: var(--cream); }
+.cb-info #cb-accept:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+@media (max-width: 680px) {
+  /* Marie rechts neben der Überschrift statt dahinter */
+  .hs-media .an-kopf-breit { object-position: 33% 50%; }
+  .hero-split--ein .hs-media::after { background: linear-gradient(to bottom, rgba(24,32,26,0.58) 0%, rgba(24,32,26,0.36) 30%, rgba(24,32,26,0.06) 48%, rgba(24,32,26,0.62) 76%, rgba(24,32,26,0.7) 100%); }
+  #cookie-banner { width: calc(100vw - 24px); max-width: none; }
+}
