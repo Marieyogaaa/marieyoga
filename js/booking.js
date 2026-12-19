@@ -65,10 +65,9 @@
     // Fester Termin: kein Dropdown, nur den Termin anzeigen
     var fixed = dates.length === 1;
     document.getElementById('booking-date-field').hidden = fixed;
-    document.getElementById('booking-date-fixed').hidden = !fixed;
+    document.getElementById('booking-date-fixed').hidden = true;
     document.getElementById('booking-date-text').textContent = fixed ? dates[0].label : '';
-    // Oben unter dem Titel nur bei Wochenkursen den Rhythmus zeigen, sonst steht der Termin doppelt
-    document.getElementById('booking-detail').textContent = fixed ? '' : current.detail + ', ';
+    document.getElementById('booking-detail').textContent = fixed ? dates[0].label : current.detail;
   }
 
   var TYPE_LABELS = {
@@ -84,6 +83,8 @@
     payment.hidden = !paid || !current || current.payOptions.length < 2;
     showRooms(paid);
     submit.textContent = paid ? 'Zahlungspflichtig buchen' : 'Verbindlich anmelden';
+    document.getElementById('booking-price').textContent = paid ? current.price : 'über Wellpass';
+    document.getElementById('booking-weiter').hidden = !paid || !current.payOptions.length;
   }
 
   // Mehrere Zahlungsoptionen (z. B. Zimmerarten): Auswahl im Zahlungskasten
@@ -92,11 +93,11 @@
     if (!current || current.payOptions.length < 2) return;
     var legend = document.createElement('span');
     legend.textContent = 'Zimmerart wählen:';
-    legend.style.cssText = 'font-size:14px;';
+    legend.className = 'korb-label';
     roomBox.appendChild(legend);
     current.payOptions.forEach(function (opt, i) {
       var label = document.createElement('label');
-      label.style.cssText = 'display:flex;align-items:center;gap:10px;cursor:pointer;';
+      label.className = 'korb-wahl';
       var input = document.createElement('input');
       input.type = 'radio';
       input.name = 'room';
@@ -143,17 +144,21 @@
     buildRooms();
 
     document.getElementById('booking-dialog-title').textContent = current.offer;
-    document.getElementById('booking-price').textContent = current.price;
+    document.getElementById('booking-price').textContent = current.price || '';
+    document.getElementById('booking-summe').hidden = current.interest;
+    document.getElementById('booking-weiter').hidden = true;
+    document.getElementById('booking-kopf').textContent = current.interest ? 'Interesse melden' : 'Deine Buchung';
+    document.getElementById('booking-bild').src = row.querySelector('.bu-klein').src;
     document.getElementById('booking-success-text').textContent = SUCCESS_TEXT[current.interest ? 'interest' : 'booking'];
     document.getElementById('booking-success-title').textContent = current.interest ? 'Danke dir!' : 'Deine Buchung ist angekommen';
 
     // Interesse melden: nur Name, E-Mail und Nachricht, ohne Termin, Buchungsart, Zahlung und AGB
     form.classList.toggle('is-interest', current.interest);
     if (current.interest) {
-      document.getElementById('booking-detail').textContent = current.detail + (current.price ? ', ' : '');
+      document.getElementById('booking-detail').textContent = current.detail;
       submit.textContent = 'Interesse senden';
       dialog.showModal();
-      form.querySelector('input[name="name"]').focus();
+      fokus();
       return;
     }
 
@@ -174,7 +179,12 @@
     fillDates(row);
     updatePayment();
     dialog.showModal();
-    form.querySelector('input[name="name"]').focus();
+    fokus();
+  }
+
+  // Am Handy nicht gleich ins Feld springen, sonst verdeckt die Tastatur die Buchung
+  function fokus() {
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) form.querySelector('input[name="name"]').focus();
   }
 
   function showError(msg) {
@@ -183,7 +193,7 @@
   }
 
   document.querySelectorAll('.booking-open').forEach(function (btn) {
-    btn.addEventListener('click', function () { open(btn.closest('tr')); });
+    btn.addEventListener('click', function () { open(btn.closest('.bu-zeile')); });
   });
 
   form.addEventListener('change', function (e) {

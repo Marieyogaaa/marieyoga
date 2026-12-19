@@ -1,17 +1,53 @@
 var GTM_ID   = 'GTM-XXXXXXX';
 var PIXEL_ID = 'XXXXXXXXXXXXXXXXX';
 
+// Das Banner erscheint nur, wenn es etwas zu entscheiden gibt, also sobald oben
+// eine echte Tracking-ID steht. Der Instagram-Feed braucht keine Zustimmung, er
+// läuft über die eigene Website (api/instagram.js).
+// Vor dem Einschalten: Datenschutzerklärung (Abschnitte 2, 7 und 10) ergänzen.
+var BRAUCHT_ZUSTIMMUNG = GTM_ID !== 'GTM-XXXXXXX' || PIXEL_ID !== 'XXXXXXXXXXXXXXXXX';
+
 document.addEventListener('DOMContentLoaded', function () {
-  // Footer-Link "Cookies": Banner jederzeit erneut öffnen
+  // Footer-Link "Cookies": Einstellungen jederzeit öffnen
   document.querySelectorAll('.cookie-settings-link').forEach(function (link) {
-    link.onclick = showCookieBanner;
+    link.onclick = BRAUCHT_ZUSTIMMUNG ? showCookieBanner : zeigeCookieInfo;
   });
+  if (!BRAUCHT_ZUSTIMMUNG) return;
 
   var consent = localStorage.getItem('cookie-consent');
   if (consent === 'all')       { loadTracking(); return; }
   if (consent === 'necessary') { return; }
   showCookieBanner();
 });
+
+// Solange kein Tracking läuft, gibt es nichts auszuwählen. Das steht hier ehrlich so,
+// statt Schalter ohne Wirkung zu zeigen.
+function zeigeCookieInfo() {
+  if (document.getElementById('cookie-banner')) return;
+  var ausloeser = document.activeElement;
+  var banner = document.createElement('div');
+  banner.id = 'cookie-banner';
+  banner.className = 'cb-info';
+  banner.setAttribute('role', 'dialog');
+  banner.setAttribute('aria-labelledby', 'cb-titel');
+  banner.innerHTML =
+    '<div id="cb-text">' +
+      '<p class="cb-title" id="cb-titel">Cookie-Einstellungen</p>' +
+      '<p>Diese Website setzt zurzeit keine Cookies, du musst also nichts auswählen. Sollte sich das ändern, frage ich dich hier vorher.</p>' +
+      '<a href="datenschutz.html">Datenschutzerklärung</a>' +
+    '</div>' +
+    '<div id="cb-btns"><button type="button" id="cb-accept">Schließen</button></div>';
+  document.body.appendChild(banner);
+  function zu() {
+    banner.remove();
+    document.removeEventListener('keydown', taste);
+    if (ausloeser) ausloeser.focus({ preventScroll: true });
+  }
+  function taste(e) { if (e.key === 'Escape') zu(); }
+  document.addEventListener('keydown', taste);
+  document.getElementById('cb-accept').onclick = zu;
+  document.getElementById('cb-accept').focus({ preventScroll: true });
+}
 
 function showCookieBanner() {
   if (document.getElementById('cookie-banner')) return;
@@ -21,8 +57,7 @@ function showCookieBanner() {
   banner.innerHTML =
     '<div id="cb-text">' +
       '<p class="cb-title">Datenschutz</p>' +
-      '<p>Ich nutze keine Cookies und kein Tracking. Auf einigen Seiten zeige ich meinen ' +
-      'Instagram-Feed, dafür werden Bilder über den Dienst Behold geladen. Du entscheidest selbst.</p>' +
+      '<p>Ich möchte mit Cookies messen, wie meine Website genutzt wird. Du entscheidest selbst.</p>' +
       '<a href="datenschutz.html">Datenschutzerklärung</a>' +
     '</div>' +
     '<div id="cb-btns">' +
@@ -36,14 +71,13 @@ function showCookieBanner() {
     localStorage.setItem('cookie-consent', 'all');
     banner.remove();
     loadTracking();
-    document.dispatchEvent(new Event('cookie-consent-all'));
   };
 
   document.getElementById('cb-necessary').onclick = function () {
     var hadConsent = localStorage.getItem('cookie-consent') === 'all';
     localStorage.setItem('cookie-consent', 'necessary');
     banner.remove();
-    // Bereits geladene externe Inhalte (Instagram-Feed) wieder entfernen
+    // Bereits geladenes Tracking wieder entfernen
     if (hadConsent) location.reload();
   };
 }

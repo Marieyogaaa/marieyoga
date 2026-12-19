@@ -4,390 +4,132 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Retreats in der Natur – marie</title>
-  <meta name="description" content="Drei Tage in der Natur mit Wandern und Yoga, in kleiner Gruppe an ausgesuchten Orten und mit viel freier Zeit.">
+  <meta name="description" content="Yoga-Retreats in der Natur, in kleiner Gruppe an ausgesuchten Orten und mit viel freier Zeit.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hanken+Grotesk:ital,wght@0,300..600;1,400&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=10">
-  <script src="image-slot.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,300..600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=92">
 </head>
-<body>
+<body class="rt">
 
-  <nav class="nav nav-dark-hero">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-logo">
-        <img src="assets/logo-marie-transparent.png" alt="marie yoga münchen" width="42" height="42">
-      </a>
-      <div class="nav-links">
-        <a href="ueber-mich.html">Über mich</a>
-        <div class="nav-item has-dropdown">
-          <a href="angebote.html" class="has-caret">Angebote</a>
-          <div class="nav-dropdown nav-dropdown--years">
-            <div class="nav-sub">
-              <a href="angebote.html#physio" class="nav-sub-trigger">Physiotherapie</a>
-              <div class="nav-subdropdown">
-                <a href="angebote.html#physio">Physiotherapie 1:1</a>
-                <a href="buchen.html#physio">Termin anfragen</a>
-              </div>
-            </div>
-            <div class="nav-sub">
-              <a href="angebote.html#yoga" class="nav-sub-trigger">Yoga</a>
-              <div class="nav-subdropdown">
-                <a href="angebote.html#yoga-outdoor">Outdoor Yoga</a>
-                <a href="angebote.html#yoga-1zu1">1:1 Yoga</a>
-                <a href="angebote.html#yoga-online">Online Yoga</a>
-              </div>
-            </div>
+  <header class="mn mn--bild">
+    <div class="mn-flaeche" aria-hidden="true"></div>
+    <a href="index.html" class="mn-logo"><img src="assets/logo-halten-verlauf.svg" alt="marie yoga münchen, zur Startseite" width="59" height="46"></a>
+    <nav class="mn-nav" id="mn-nav" aria-label="Hauptmenü">
+      <ul class="mn-haupt">
+        <li><a href="ueber-mich.html">Über mich</a></li>
+        <li class="mn-mit">
+          <a href="angebote.html">Angebote</a>
+          <button type="button" class="mn-auf" aria-expanded="false" aria-label="Unterpunkte von Angebote"></button>
+          <div class="mn-sub">
+            <div class="mn-text"><p>Von der Einzelbehandlung bis zum Retreat.</p><a href="angebote.html">Alle Angebote ansehen</a></div>
+            <div class="mn-foto" aria-hidden="true"><img data-src="uploads/menue/physio.jpg" alt="" class="is-an"><img data-src="uploads/menue/outdoor.jpg" alt=""><img data-src="uploads/menue/einzel.jpg" alt=""><img data-src="uploads/menue/online.jpg" alt=""></div>
+            <ul>
+              <li><a href="angebote.html#physio">Physiotherapie</a></li>
+              <li><a href="angebote.html#yoga-outdoor">Outdoor Yoga</a></li>
+              <li><a href="angebote.html#yoga-1zu1">1:1 Yoga</a></li>
+              <li><a href="angebote.html#yoga-online">Online Yoga</a></li>
+            </ul>
           </div>
-        </div>
-        <div class="nav-item has-dropdown">
-          <a href="retreats.html" class="has-caret">Retreats</a>
-          <div class="nav-dropdown nav-dropdown--years">
-            <div class="nav-sub">
-              <a href="retreats.html#2026" class="nav-sub-trigger">2026</a>
-              <div class="nav-subdropdown">
-                <a href="retreats.html#juli">Juli: InBalance</a>
-                <a href="retreats.html#august">August: Physio &amp; Yoga</a>
-                <a href="retreats.html#september">September: Somatic</a>
-              </div>
-            </div>
-            <div class="nav-sub">
-              <a href="retreats.html#2027" class="nav-sub-trigger">2027</a>
-              <div class="nav-subdropdown">
-                <a href="retreats.html#somatics-2027">Somatics Weekend</a>
-                <a href="retreats.html#bergkraft-2027">Juni: Bergkraft</a>
-                <a href="retreats.html#wander-2027">Juli/August: Wander &amp; Wonder</a>
-              </div>
-            </div>
+        </li>
+        <li class="mn-mit">
+          <a href="retreats.html">Retreats</a>
+          <button type="button" class="mn-auf" aria-expanded="false" aria-label="Unterpunkte von Retreats"></button>
+          <div class="mn-sub">
+            <div class="mn-text"><p>Yoga und Natur in kleiner Gruppe, an ausgesuchten Orten und mit viel freier Zeit.</p><a href="retreats.html">Alle Retreats ansehen</a></div>
+            <div class="mn-foto" aria-hidden="true"><img data-src="uploads/menue/karls.jpg" alt="" class="is-an"><img data-src="uploads/menue/wander.jpg" alt=""><img data-src="uploads/menue/rueckblick.jpg" alt=""></div>
+            <ul>
+              <li><a href="retreat-bergkraft.html">Bergkraft im Karls <small>4.–6. Juni 2027</small></a></li>
+              <li><a href="retreat-wander-wonder.html">Wander &amp; Wonder <small>Juli oder August 2027</small></a></li>
+              <li><a href="retreats.html#eindruecke">Vergangene Retreats <small>Eindrücke</small></a></li>
+            </ul>
           </div>
-        </div>
-        <div class="nav-item has-dropdown">
-          <a href="events.html" class="has-caret">Events</a>
-          <div class="nav-dropdown">
-            <a href="events.html">Alle Events</a>
-            <a href="events.html#von-innen-warm">Von innen warm, 13.11.2026</a>
-            <a href="events.html#adventskalender">Adventskalender 2026</a>
-            <a href="events.html#brunch">Yoga &amp; Brunch, Termin folgt</a>
-            <a href="events.html#midsommar">Midsommar, 25.6.2027</a>
-            <a href="events.html#private-events">Private Events</a>
+        </li>
+        <li class="mn-mit">
+          <a href="events.html">Events</a>
+          <button type="button" class="mn-auf" aria-expanded="false" aria-label="Unterpunkte von Events"></button>
+          <div class="mn-sub">
+            <div class="mn-text"><p>Yoga, Kreatives und gemeinsame Zeit, immer in kleiner Runde.</p><a href="events.html">Alle Events ansehen</a></div>
+            <div class="mn-foto" aria-hidden="true"><img data-src="uploads/menue/midsommar.jpg" alt="" class="is-an"><img data-src="uploads/menue/brunch.jpg" alt=""><img data-src="uploads/menue/privat.jpg" alt=""><img data-src="uploads/menue/vergangen.jpg" alt=""></div>
+            <ul>
+              <li><a href="events.html#midsommar">Midsommar <small>25. Juni 2027</small></a></li>
+              <li><a href="events.html#brunch">Yoga &amp; Brunch <small>Termin folgt</small></a></li>
+              <li><a href="events.html#private-events">Private Events <small>Auf Anfrage</small></a></li>
+              <li><a href="events.html#vergangene-events">Vergangene Events</a></li>
+            </ul>
           </div>
-        </div>
+        </li>
+      </ul>
+      <div class="mn-kontakt">
+        <a href="buchen.html" class="hero-pill">Termin buchen</a>
+        <a href="mailto:info@marieyogaaa.de">info@marieyogaaa.de</a>
+        <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener">Instagram</a>
       </div>
-      <a href="buchen.html" class="btn btn-primary nav-cta">Buchen</a>
-      <button class="nav-burger" aria-label="Menü öffnen" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+    </nav>
+    <a href="buchen.html" class="btn btn-primary mn-cta">Buchen</a>
+    <button type="button" class="mn-burger" aria-controls="mn-nav" aria-expanded="false" aria-label="Menü öffnen"><span></span><span></span></button>
+  </header>
+  <div class="mn-schleier" aria-hidden="true"></div>
 
-  <!-- Hero Slider -->
-  <section class="rhs">
-    <div class="rhs-track">
-      <div class="rhs-slide active" style="background-image:url('uploads/retreat-hero-02.png')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-03.png')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-04.jpg')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-05.jpg')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-06.jpg')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-07.jpg')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-09.webp')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-hero-11.webp')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-sophie-01.webp')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-sophie-02.webp')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-sophie-03.webp')"></div>
-      <div class="rhs-slide" style="background-image:url('uploads/retreat-sophie-04.webp')"></div>
-    </div>
-    <div class="rhs-overlay"></div>
-    <div class="container rhs-content">
-      <h1>Retreats in der Natur</h1>
-      <p>Drei Tage in den Bergen, in kleiner Gruppe und mit Raum und Zeit, um einfach zu SEIN.</p>
-      <div style="display:flex;gap:14px;flex-wrap:wrap;">
-        <a href="buchen.html#retreats" class="btn btn-solid-white">Jetzt buchen</a>
-        <a href="#programm" class="btn btn-ghost">Mehr erfahren</a>
-      </div>
-    </div>
-    <div class="rhs-dots">
-      <button class="rhs-dot active" aria-label="Bild 1"></button>
-      <button class="rhs-dot" aria-label="Bild 2"></button>
-      <button class="rhs-dot" aria-label="Bild 3"></button>
-      <button class="rhs-dot" aria-label="Bild 4"></button>
-      <button class="rhs-dot" aria-label="Bild 5"></button>
-      <button class="rhs-dot" aria-label="Bild 6"></button>
-      <button class="rhs-dot" aria-label="Bild 7"></button>
-      <button class="rhs-dot" aria-label="Bild 8"></button>
-      <button class="rhs-dot" aria-label="Bild 9"></button>
-      <button class="rhs-dot" aria-label="Bild 10"></button>
-      <button class="rhs-dot" aria-label="Bild 11"></button>
-      <button class="rhs-dot" aria-label="Bild 12"></button>
-    </div>
-  </section>
-  <script>
-  (function(){
-    var slides = document.querySelectorAll('.rhs-slide');
-    var dots   = document.querySelectorAll('.rhs-dot');
-    var cur    = 0;
-    function goTo(n){
-      slides[cur].classList.remove('active');
-      dots[cur].classList.remove('active');
-      cur = (n + slides.length) % slides.length;
-      slides[cur].classList.add('active');
-      dots[cur].classList.add('active');
-    }
-    // Läuft ruhig von allein weiter; ein Klick aufs Bild springt zum nächsten
-    var DAUER = 7000;
-    var timer;
-    function neuStarten(){ clearInterval(timer); timer = setInterval(function(){ goTo(cur+1); }, DAUER); }
-    neuStarten();
-    dots.forEach(function(d,i){ d.onclick = function(e){ e.stopPropagation(); goTo(i); neuStarten(); }; });
-    document.querySelector('.rhs').addEventListener('click', function(e){
-      if (e.target.closest('a, button')) return;
-      goTo(cur+1); neuStarten();
-    });
-  })();
-  </script>
-
-  <!-- Intro -->
-  <section class="retreat-content" id="programm">
-    <div class="container">
-      <!-- Filter nach Jahr -->
-      <div class="angebote-filter" role="group" aria-label="Retreats nach Jahr filtern">
-        <button type="button" class="filter-btn" data-filter="2026" aria-pressed="false">2026</button>
-        <button type="button" class="filter-btn is-active" data-filter="2027" aria-pressed="true">2027</button>
-      </div>
-
-      <!-- Dates 2026 -->
-      <div data-category="2026" hidden>
-        <h2 style="margin-bottom:8px;">Drei Wochenenden auf der Schönfeldhütte</h2>
-        <p style="color:var(--text-muted);max-width:520px;margin-bottom:40px;font-size:17px;">Alle Termine auf der Schönfeldhütte am Spitzingsee. Freitag bis Sonntag nachmittags.</p>
-        <div class="dates-grid">
-          <div class="date-card" id="juli">
-            <span class="d-month">3.–5. Juli 2026</span>
-            <div class="d-title">In Balance</div>
-            <p class="d-meta">Mit Special Guest Laura Marks. Schönfeldhütte am Spitzingsee.</p>
-            <div class="d-price">399 €</div>
-            <p class="d-hinweis">Dieser Retreat hat stattgefunden. Eine Buchung ist nicht mehr möglich.</p>
-          </div>
-          <div class="date-card" id="august">
-            <span class="d-month">7.–9. August 2026</span>
-            <div class="d-title">Physio &amp; Yoga</div>
-            <p class="d-meta">Anatomisches Physio-Wissen im Fokus der Yoga-Praxis. Schönfeldhütte.</p>
-            <div class="d-price">399 €</div>
-            <p class="d-hinweis">Dieser Retreat hat stattgefunden. Eine Buchung ist nicht mehr möglich.</p>
-          </div>
-          <div class="date-card" id="september">
-            <span class="d-month">18.–20. September 2026</span>
-            <div class="d-title">Yoga &amp; Somatic</div>
-            <p class="d-meta">Yoga und Somatic Beings. Schönfeldhütte.</p>
-            <div class="d-price">399 €</div>
-            <p class="d-hinweis">Dieser Retreat hat stattgefunden. Eine Buchung ist nicht mehr möglich.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Dates 2027 -->
-      <div data-category="2027">
-        <h2 style="margin-bottom:8px;">Retreats 2027</h2>
-        <p style="color:var(--text-muted);max-width:520px;margin-bottom:40px;font-size:17px;">Save the Date. Weitere Infos folgen.</p>
-        <div class="dates-grid">
-          <div class="date-card" id="somatics-2027">
-            <span class="d-month">In Bearbeitung</span>
-            <span class="cs-badge">Sneak Peek</span>
-            <div class="d-title">Somatics Weekend Retreat</div>
-            <p class="d-meta">Mit der lieben Yvonne Garske. Der Zeitpunkt steht noch nicht fest, weitere Infos folgen.</p>
-            <a href="buchen.html#somatics-2027" class="zeile-aktion">Interesse melden</a>
-          </div>
-          <div class="date-card" id="bergkraft-2027">
-            <span class="d-month">4.–6. Juni 2027</span>
-            <div class="d-title">Bergkraft: Yoga &amp; Auszeit</div>
-            <p class="d-meta">Dein Sommerstart in Mittenwald: Yoga, Brunch und Wandern, zwei Nächte im Karls mit dem Karwendel vor der Tür. Fr–So, maximal 7 Teilnehmerinnen. <a href="https://bergkraftmarieyogaretreat.netlify.app" target="_blank" rel="noopener" style="text-decoration:underline;white-space:nowrap;">Programmbeschreibung hier klicken</a></p>
-            <div class="d-price">450–530 €</div>
-            <p class="d-hinweis">Je nach Zimmerwahl</p>
-            <a href="buchen.html#mittenwald-2027" class="zeile-aktion">Jetzt anmelden</a>
-          </div>
-          <div class="date-card" id="wander-2027">
-            <span class="d-month">Evtl. 23.–25. Juli oder 27.–29. August 2027</span>
-            <div class="d-title">Wander &amp; Wonder 2027</div>
-            <p class="d-meta">Das Datum wird noch abgeklärt. Weitere Infos folgen.</p>
-            <a href="buchen.html#wander-2027" class="zeile-aktion">Interesse melden</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="retreat-ueber">
-        <h2>Über die Retreats</h2>
-        <p>Ein paar Tage, die nur dir gehören. Und vor allem Zeit, um wirklich anzukommen.</p>
-      </div>
-
-      <!-- Drei Zeilen: Überschrift links bleibt stehen, rechts Bilder und Text -->
-      <div class="raum">
-        <article class="raum-zeile" id="der-ort">
-          <h2 class="raum-label">Der Ort</h2>
-          <div class="raum-inhalt">
-            <div class="raum-galerie">
-              <div class="raum-galerie-track">
-              <img src="uploads/retreat-galerie/ort-1.webp" alt="Weg zur Hütte über die Almwiese" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/ort-2.webp" alt="Wanderung in den Sonnenuntergang" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/ort-3.webp" alt="Wanderin über dem Spitzingsee" width="900" height="1125" loading="lazy">
-              </div>
-            </div>
-            <h3>Orte, an denen ich selbst gern wäre</h3>
-            <p>Ich wähle Orte aus, an denen ich selbst gern wäre, zum Beispiel die Schönfeldhütte am Spitzingsee. Wir wandern, essen gemeinsam und leben ein paar Tage einfach in den Bergen.</p>
-          </div>
-        </article>
-        <article class="raum-zeile" id="der-tag">
-          <h2 class="raum-label">Der Tag</h2>
-          <div class="raum-inhalt">
-            <div class="raum-galerie">
-              <div class="raum-galerie-track">
-              <img src="uploads/retreat-galerie/tag-1.webp" alt="Yoga im Kreis auf der Bergwiese" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/tag-2.webp" alt="Yoga auf der Terrasse der Hütte" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/tag-3.webp" alt="Meditation auf der Bergwiese" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/tag-4.webp" alt="Entspannung mit Augenkissen und Notizbuch" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/tag-5.webp" alt="Frühstück in der Hütte" width="900" height="1125" loading="lazy">
-              </div>
-            </div>
-            <h3>Yoga, Wandern und Abende, die sich ergeben</h3>
-            <p>Morgens achtsam in den Tag starten, meditieren, journalen, dir Zeit schenken. Yoga, Wandern, den Bergtag genießen.</p>
-            <p>Snacks und ätherische Öle begleiten dich durch die drei Tage.</p>
-          </div>
-        </article>
-        <article class="raum-zeile" id="die-gruppe">
-          <h2 class="raum-label">Die Gruppe</h2>
-          <div class="raum-inhalt">
-            <div class="raum-galerie">
-              <div class="raum-galerie-track">
-              <img src="uploads/retreat-galerie/gruppe-1.webp" alt="Die Gruppe vor der Wanderung" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/gruppe-2.webp" alt="Gemeinsames Abendessen in der Stube" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/gruppe-3.webp" alt="Yoga auf der Lichtung" width="900" height="1125" loading="lazy">
-              <img src="uploads/retreat-galerie/gruppe-4.webp" alt="Die Gruppe beim Sonnenuntergang auf dem Felsen" width="900" height="1125" loading="lazy">
-              </div>
-            </div>
-            <h3>Klein, ohne engen Zeitplan</h3>
-            <p>Wir sind eine kleine Gruppe von höchstens neun Personen, und es gibt keinen engen Zeitplan, sondern viel Raum. Dazwischen hast du freie Zeit, für dich oder mit den anderen. Ein paar kleine Überraschungen von mir sind auch dabei.</p>
-            <a href="buchen.html#retreats" class="zeile-aktion">Retreat buchen</a>
-          </div>
-        </article>
-      </div>
+  <section class="hero-split hero-split--retreats">
+    <div class="hs-media hs-media--bild"><img src="uploads/retreat-hero/yoga-kreis.jpg" alt="Yoga im Kreis auf einer Bergwiese" style="object-position:50% 40%"></div>
+    <div class="hs-media hs-media--video"><video autoplay muted loop playsinline preload="metadata" poster="uploads/retreat-hero/wasser-poster.jpg" aria-hidden="true">
+        <source src="uploads/retreat-hero/wasser-laub-mobil.mp4" type="video/mp4" media="(max-width: 680px)">
+        <source src="uploads/retreat-hero/wasser-laub.mp4" type="video/mp4">
+      </video></div>
+    <h1><span>Retreats</span> <span>in der Natur</span></h1>
+    <div class="hs-unten">
+      <div class="hs-spalte"><div class="hs-inhalt hs-ctas">
+        <a href="#2027" class="hero-pill">Retreats 2027</a>
+        <a href="#eindruecke" class="hero-link">Eindrücke ansehen</a>
+      </div></div>
+      <div class="hs-spalte hs-spalte--rechts"><div class="hs-inhalt">
+        <p class="hs-text">In kleiner Gruppe, mit Raum und Zeit, um einfach zu SEIN.</p>
+        <button type="button" class="hs-icon hs-pause" aria-label="Video anhalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hs-p1" d="M9 6v12M15 6v12"/><path class="hs-p2" d="M8 5.5v13l10-6.5z"/></svg></button>
+      </div></div>
     </div>
   </section>
 
-  <!-- Retreat Programm (nur im Filter 2026 sichtbar) -->
-  <section data-category="2026" hidden style="background: var(--green); padding: var(--pad-y) 0; color: var(--cream);">
-    <div class="container">
-      <div style="max-width: 800px;">
-        <h2 style="color: var(--cream); margin-bottom: 6px;">Wander &amp; Wonder – In Balance</h2>
-        <p style="color: var(--wisteria); font-family: var(--f-h); font-size: 18px; margin-bottom: 36px; font-style: italic;">Ein Berg-Yoga-Retreat am Spitzingsee</p>
+  <section class="rt-satz">
+    <p>Drei Tage in den Bergen mit Yoga, Wandern und gemeinsamem Essen. Für alle, die Abstand vom Alltag brauchen und ihren Körper draußen wieder spüren wollen.</p>
+  </section>
 
-        <p style="color: rgba(255,253,247,0.88); font-size: 18px; line-height: 1.75; margin-bottom: 32px;">Gönn dir eine Auszeit in den Bergen rund um den Spitzingsee und finde zurück IN BALANCE. Das Programm lässt dir viel Luft, und das Wochenende gehört ganz dir.</p>
+  <section class="rt-karten" id="2027" aria-label="Retreats 2027">
+    <a class="rt-karte" id="bergkraft-2027" href="retreat-bergkraft.html">
+      <img src="uploads/retreat-hero/alpengluehen.jpg" alt="" loading="lazy" style="object-position:50% 60%">
+      <span class="rt-karte-wann">4.–6. Juni 2027</span>
+      <span class="rt-karte-text"><strong>Bergkraft im Karls</strong><span>Dein Sommerstart in Mittenwald: Yoga, Brunch und Wandern, mit dem Karwendel vor der Tür.</span><em>Retreat ansehen <i class="pfeil" aria-hidden="true"></i></em></span>
+    </a>
+    <a class="rt-karte" id="wander-2027" href="retreat-wander-wonder.html">
+      <img src="uploads/retreat-hero/gruppe-unterwegs.jpg" alt="" loading="lazy" style="object-position:50% 40%">
+      <span class="rt-karte-wann">Juli oder August 2027</span>
+      <span class="rt-karte-text"><strong>Wander &amp; Wonder</strong><span>Ein Berg-Yoga-Retreat mit Wandern, Yoga und viel freier Zeit. Der Termin folgt.</span><em>Retreat ansehen <i class="pfeil" aria-hidden="true"></i></em></span>
+    </a>
+  </section>
 
-        <div style="margin-bottom: 40px;">
-          <p style="color: var(--wisteria); font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 18px;">Was dich erwartet</p>
-          <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
-            <li style="display: flex; gap: 14px; color: rgba(255,253,247,0.82); font-size: 16px;"><span style="color: var(--wisteria); flex-shrink:0;">•</span>Abwechslungsreiche Yoga- &amp; Pranayama-Einheiten für jedes Level</li>
-            <li style="display: flex; gap: 14px; color: rgba(255,253,247,0.82); font-size: 16px;"><span style="color: var(--wisteria); flex-shrink:0;">•</span>Achtsame Mindset-Sessions, Impulse &amp; gemeinsamer Austausch</li>
-            <li style="display: flex; gap: 14px; color: rgba(255,253,247,0.82); font-size: 16px;"><span style="color: var(--wisteria); flex-shrink:0;">•</span>Zeit und Übungen draußen in der Natur</li>
-          </ul>
-        </div>
-
-        <p style="color: rgba(255,253,247,0.82); font-size: 17px; line-height: 1.75; margin-bottom: 16px;">Gemeinsam schaffen wir Raum, um zur Ruhe zu kommen, Abstand vom Alltag zu gewinnen und neue Klarheit zu finden. Zwischen Bergen, frischer Luft und bewusster Bewegung kannst du Kraft tanken und Impulse mitnehmen, die dich auch nach dem Wochenende noch begleiten.</p>
-        <p style="color: rgba(255,253,247,0.7); font-size: 16px; font-style: italic; margin-bottom: 48px;">Ein Wochenende für Körper, Geist und Natur, zum Durchatmen und Auftanken.</p>
-
-        <!-- Info Box -->
-        <div style="background: rgba(255,253,247,0.07); border: 1px solid rgba(255,253,247,0.15); border-radius: var(--r-lg); padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px;">
-          <div style="display: flex; flex-direction: column; gap: 18px;">
-            <div>
-              <p style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wisteria); margin-bottom: 4px;">Termin</p>
-              <p style="color: var(--cream); font-size: 16px;">3.–5. Juli 2026</p>
-            </div>
-            <div>
-              <p style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wisteria); margin-bottom: 4px;">Treffpunkt</p>
-              <p style="color: var(--cream); font-size: 16px;">Freitag, 15:00 Uhr<br>Spitzingsattel</p>
-            </div>
-            <div>
-              <p style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wisteria); margin-bottom: 4px;">Ende</p>
-              <p style="color: var(--cream); font-size: 16px;">Sonntagmittag</p>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 18px;">
-            <div>
-              <p style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wisteria); margin-bottom: 4px;">Unterkunft</p>
-              <p style="color: var(--cream); font-size: 16px;">Schönfeldhütte<br>10er Bettenlager</p>
-            </div>
-            <div>
-              <p style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wisteria); margin-bottom: 4px;">Verpflegung</p>
-              <p style="color: var(--cream); font-size: 16px;">Halbpension inklusive</p>
-            </div>
-            <div>
-              <p style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wisteria); margin-bottom: 4px;">Mit</p>
-              <p style="color: var(--cream); font-size: 16px;">Marie Henriksson &amp; Laura Marks</p>
-            </div>
-          </div>
-          <div style="grid-column: 1 / -1; border-top: 1px solid rgba(255,253,247,0.12); padding-top: 24px;">
-            <p style="color: rgba(255,253,247,0.6); font-size: 14px;">An- &amp; Abreise selbst organisiert. Nach der Buchung erhältst du Zugang zur WhatsApp-Gruppe, über die wir uns koordinieren.</p>
-          </div>
-        </div>
-
+  <section class="insta rt-band" id="eindruecke">
+    <div class="insta-kopf">
+      <h2>Eindrücke aus vergangenen Retreats</h2>
+      <div class="insta-text">
+        <div class="insta-zeile"><span></span><span class="insta-pfeile"><button type="button" class="stimmen-arrow" aria-label="Vorherige Bilder"></button><button type="button" class="stimmen-arrow" aria-label="Nächste Bilder"></button></span></div>
       </div>
+    </div>
+    <div class="insta-band" tabindex="-1">
+      <div class="insta-bild"><video muted loop playsinline preload="none" poster="uploads/retreat-hero/clip-wandern-poster.jpg?v=2" aria-label="Gruppe wandert im Abendlicht über die Alm"><source src="uploads/retreat-hero/clip-wandern.mp4?v=2" type="video/mp4"></video></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-marie.jpg?v=2" alt="Marie sitzt lachend auf einer Wiese" loading="lazy"></div>
+      <div class="insta-bild"><video muted loop playsinline preload="none" poster="uploads/retreat-hero/clip-kakao-poster.jpg?v=2" aria-label="Becher mit warmem Kakao und einer Rosenblüte"><source src="uploads/retreat-hero/clip-kakao.mp4?v=2" type="video/mp4"></video></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-weg.jpg?v=2" alt="Wandergruppe von hinten in einem Bergtal" loading="lazy"></div>
+      <div class="insta-bild"><video muted loop playsinline preload="none" poster="uploads/retreat-hero/clip-schilf-poster.jpg?v=2" aria-label="Schilf am See vor hohen Gipfeln"><source src="uploads/retreat-hero/clip-schilf.mp4?v=2" type="video/mp4"></video></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-kerzen.jpg?v=2" alt="Kerzen und Lavendel auf einem hellen Tuch" loading="lazy"></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-abend.jpg?v=2" alt="Wanderin im Licht der untergehenden Sonne" loading="lazy"></div>
+      <div class="insta-bild"><video muted loop playsinline preload="none" poster="uploads/retreat-hero/clip-kuehe-poster.jpg?v=2" aria-label="Kühe grasen auf der Almwiese"><source src="uploads/retreat-hero/clip-kuehe.mp4?v=2" type="video/mp4"></video></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-brotzeit.jpg?v=2" alt="Gemeinsames Frühstück auf der Hütte" loading="lazy"></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-steg.jpg?v=2" alt="Weg mit Holzsteg durch eine Moorwiese" loading="lazy"></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-matte.jpg?v=2" alt="Entspannung mit Augenkissen und Notizbuch" loading="lazy"></div>
+      <div class="insta-bild"><img src="uploads/retreat-hero/b-blick.jpg?v=2" alt="Blick über die Berge bei Sonnenuntergang" loading="lazy"></div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section class="faq-zeilen">
-    <div class="container">
-      <h2 class="faq-titel">Häufige <em>Fragen</em> zu den Retreats</h2>
-      <div class="faq-liste">
-
-        <details class="faq-item">
-          <summary>Was ist im Preis enthalten?</summary>
-          <p>Unterkunft in der Schönfeldhütte (10er Bettenlager), Halbpension, alle Yoga- und Pranayama-Einheiten, Mindset-Sessions, Wanderungen. Ätherische Öle nutze ich vor allem als Begleitung in unserer Yoga-Praxis. An- und Abreise organisierst du selbst, wir koordinieren uns über eine gemeinsame Retreat WhatsApp-Gruppe.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Wie groß ist die Gruppe?</summary>
-          <p>Maximal 9 Personen. Die Retreats sind bewusst klein gehalten, damit eine vertraute Atmosphäre entsteht und ich auf jeden eingehen kann.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Für wen sind die Retreats?</summary>
-          <p>Meine Retreats sind für jedes Yoga-Level offen. Wichtig ist nur, dass du dich körperlich fit genug fühlst, um ein paar Stunden in den Bergen zu wandern. Vorerfahrung im Yoga braucht es nicht.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Brauche ich Yoga-Erfahrung?</summary>
-          <p>Nein. Die Einheiten sind so gestaltet, dass alle mitmachen können, egal ob du noch nie auf einer Matte gestanden hast oder schon jahrelang übst. Was zählt, ist die Bereitschaft, dich zu bewegen und offen zu sein.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Was muss ich mitbringen?</summary>
-          <p>Wanderschuhe, Wetterkleidung in Lagen, eine Yogamatte (oder Leihoptionen vor Ort anfragen) und die Bereitschaft, loszulassen. Genaue Packliste bekommst du nach der Buchung.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Wie buche ich einen Platz?</summary>
-          <p>Über den Buchen-Button direkt hier oder per Mail an <a href="mailto:info@marieyogaaa.de">info@marieyogaaa.de</a>. Die Plätze sind begrenzt, also meld dich bei Interesse früh.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Gibt es eine Stornierungs­möglichkeit?</summary>
-          <p>Bis 6 Wochen vor dem Retreat ist eine kostenlose Stornierung möglich. Danach kann der Platz an eine andere Person weitergegeben werden. Bei Fragen einfach melden.</p>
-        </details>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Banner -->
-  <section style="background:var(--sage);padding:80px 0;">
-    <div class="container" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px;">
-      <h2 style="max-width:560px;">Fragen? Dann meld dich kurz</h2>
-      <p style="color:rgba(52,79,56,0.75);max-width:480px;">Wenn du unsicher bist oder mehr Details brauchst, bevor du buchst, schreib mir einfach.</p>
-      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:8px;">
-        <a href="buchen.html#retreats" class="btn btn-primary">Jetzt buchen</a>
-        <a href="mailto:info@marieyogaaa.de" class="btn btn-outline">Nachfragen</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Retreat Testimonials -->
   <section class="testimonials-section testimonials-verlauf sec">
     <div class="container">
       <div class="testimonials-header">
@@ -447,59 +189,72 @@
     </div>
   </section>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="footer-logo"><img src="assets/logo-marie-transparent.png" alt="marie yoga münchen"></a>
-          <ul class="footer-contact">
-            <li><a href="mailto:info@marieyogaaa.de"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@marieyogaaa.de</a></li>
-            <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>München</span></li>
-          </ul>
-          <div class="footer-social">
-            <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
-          </div>
-          <a href="buchen.html" class="btn btn-primary footer-cta">Termin buchen</a>
-        </div>
+  <section class="rt-drei">
+    <h2>Über die Retreats</h2>
+    <div class="rt-drei-spalten">
+      <article id="der-ort"><h3>Wo wir sind</h3><p>Ich suche Häuser aus, in denen ich selbst gern Urlaub machen würde. 2026 waren wir auf der Schönfeldhütte am Spitzingsee. Im Juni 2027 fahren wir nach Mittenwald ins Karls.</p></article>
+      <article id="der-tag"><h3>Wie die Tage aussehen</h3><p>Morgens meditieren wir, dann kommt Yoga. Wir gehen wandern und essen zusammen. Dazwischen hast du frei und machst, worauf du Lust hast.</p></article>
+      <article id="die-gruppe"><h3>Wer mitkommt</h3><p>Wir sind höchstens neun Leute, so habe ich für alle Zeit. Ob du schon lange Yoga machst oder noch nie auf einer Matte standst, ist egal.</p></article>
+    </div>
+  </section>
 
-        <nav class="footer-col" aria-label="Seiten">
+  <section class="st-teil rt-ziel">
+    <div class="st-foto"><img src="uploads/retreat-hero/marie-blumenwiese.jpg" alt="Marie sitzt lachend in einer Blumenwiese" loading="lazy" style="object-position:50% 60%"></div>
+    <div class="st-flaeche">
+      <h2>Welches passt zu dir?</h2>
+      <div>
+        <p class="rt-lead">Wenn du unsicher bist oder mehr Details brauchst, schreib mir einfach.</p>
+        <div class="rt-knoepfe"><a href="#2027" class="btn btn-primary">Retreats 2027 ansehen</a><a href="mailto:info@marieyogaaa.de" class="text-link">Frage stellen</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="fuss">
+    <div class="fuss-innen">
+      <div class="fuss-spalten">
+        <div class="fuss-spalte">
+          <h2>Kontakt</h2>
+          <a href="mailto:info@marieyogaaa.de">info@marieyogaaa.de</a>
+          <a href="https://www.instagram.com/marieyogaaa/" target="_blank" rel="noopener" class="fuss-insta" aria-label="Marie auf Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
+        </div>
+        <nav class="fuss-spalte" aria-label="Seiten">
+          <h2>Seiten</h2>
           <a href="index.html">Home</a>
           <a href="ueber-mich.html">Über mich</a>
           <a href="angebote.html">Angebote</a>
           <a href="buchen.html">Buchen</a>
         </nav>
-        <nav class="footer-col" aria-label="Angebote">
+        <nav class="fuss-spalte" aria-label="Angebote">
+          <h2>Angebote</h2>
           <a href="angebote.html#physio">Physiotherapie</a>
-          <a href="angebote.html#yoga-outdoor">Outdoor Yoga</a>
-          <a href="angebote.html#yoga-1zu1">1:1 Yoga</a>
-          <a href="angebote.html#yoga-online">Online Yoga</a>
+          <a href="angebote.html#yoga">Yoga</a>
+          <a href="events.html">Events</a>
+          <a href="retreats.html">Retreats</a>
         </nav>
-        <nav class="footer-col" aria-label="Retreats und Events">
-          <a href="retreats.html#2027">Retreats 2027</a>
-          <a href="retreats.html#2026">Retreats 2026</a>
-          <a href="events.html">Alle Events</a>
-          <a href="events.html#midsommar">Midsommar</a>
-        </nav>
-        <nav class="footer-col" aria-label="Rechtliches">
+        <nav class="fuss-spalte" aria-label="Rechtliches">
+          <h2>Rechtliches</h2>
           <a href="impressum.html">Impressum</a>
           <a href="datenschutz.html">Datenschutz</a>
           <a href="agb.html">AGB</a>
-          <button type="button" class="cookie-settings-link">Cookie-Einstellungen</button>
+          <button type="button" class="cookie-settings-link">Cookies</button>
         </nav>
       </div>
-      <div class="footer-bottom">
-        <span>© 2026 Marieyoga – Yoga &amp; Physiotherapie in München</span>
-        <a href="#" class="footer-top">Nach oben ↑</a>
+      <div class="fuss-ende">
+        <p>© 2026 Marieyoga<br><a href="https://www.wavepurpose.com" target="_blank" rel="noopener">Website by wavepurpose</a></p>
+        <div class="fuss-marke"><img src="assets/logo-halten-verlauf.svg" alt=""></div>
+        <a href="#" class="footer-top">Nach oben <i class="pfeil pfeil--hoch" aria-hidden="true"></i></a>
       </div>
     </div>
   </footer>
 
-  <script src="js/nav.js"></script>
-  <script src="js/reveal.js?v=3"></script>
-  <script src="js/zeilen.js"></script>
-  <script src="js/raum-galerie.js"></script>
-  <script src="js/angebote-filter.js?v=3"></script>
+  <script src="js/menue.js?v=3"></script>
+  <script src="js/footer.js?v=4"></script>
+  <script src="js/hero-split.js?v=5"></script>
+  <script src="js/karls-buehne.js"></script>
+  <script src="js/retreat.js?v=3"></script>
   <script src="js/testimonial-slider.js"></script>
-  <script src="js/cookie-banner.js"></script>
+  <script src="js/reveal.js?v=3"></script>
+  <script src="js/instagram-feed.js?v=7"></script>
+  <script src="js/cookie-banner.js?v=4"></script>
 </body>
 </html>
